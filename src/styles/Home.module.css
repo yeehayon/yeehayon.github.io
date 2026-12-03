@@ -1,0 +1,88 @@
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  width: 25vw;
+  min-width: 200px;
+  height: auto;
+  color: var(--explorer-bg);
+}
+
+/* 한 글자씩 타이핑되는 효과 + 깜빡이는 커서 */
+.typewriter h1 {
+  margin: 0 auto;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 2.5rem;
+  letter-spacing: 0.15em;
+  border-right: 0.15em solid var(--accent-color);
+  animation:
+    typing 1.5s steps(var(--chars, 20)),
+    blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: var(--accent-color); }
+}
+
+.heading {
+  margin: 1em 0;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.5em;
+}
+
+.buttons button {
+  padding: 0.4em 0.8em;
+  color: inherit;
+  font-family: system-ui, sans-serif;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.buttons button:hover {
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.primary {
+  background-color: var(--accent-color);
+  border: none;
+  font-weight: 700;
+}
+
+.secondary {
+  background-color: transparent;
+  border: 0.1em solid var(--accent-color);
+}
+
+@media (max-width: 800px) {
+  .typewriter h1 {
+    font-size: 1rem;
+  }
+  .heading,
+  .buttons button {
+    font-size: 0.8rem;
+  }
+}

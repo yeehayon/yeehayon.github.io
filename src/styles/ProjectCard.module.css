@@ -1,0 +1,89 @@
+.card {
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--article-bg);
+  border-radius: 0.5em;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.imageWrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* 왼쪽 위 모서리를 가로지르는 대각선 리본 */
+.ribbon {
+  position: absolute;
+  top: 19%;
+  left: 13%;
+  width: 150%;
+  padding: 0.3em 0;
+  background-color: var(--accent-color);
+  text-align: center;
+  white-space: nowrap;
+  transform: translate(-50%, -50%) rotate(-43deg);
+}
+
+.content {
+  padding: 1em;
+}
+
+.title {
+  margin-bottom: 0.5em;
+}
+
+.desc {
+  min-height: 2.8em;
+  margin-bottom: 0.5em;
+  font-size: 0.8em;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0.5em 0.5em 0 0;
+}
+
+.pill {
+  display: block;
+  margin-top: 1em;
+  padding: 0.3em;
+  border: 2px solid;
+  border-radius: 1em;
+  text-align: center;
+  transition: background-color 0.5s;
+}
+
+.retro { border-color: #ff4154; }
+.retro:hover { background-color: #ff4154; }
+.docs { border-color: #416dff; }
+.docs:hover { background-color: #416dff; }
+.github { border-color: #00ad00; }
+.github:hover { background-color: #00ad00; }
+.demo { border-color: #f38f1e; }
+.demo:hover { background-color: #f38f1e; }
+
+.linkRow {
+  display: flex;
+  gap: 1em;
+}
+
+.linkRow .pill {
+  flex: 1;
+}
+
+@media (max-width: 720px) {
+  .card {
+    font-size: 0.85rem;
+  }
+}

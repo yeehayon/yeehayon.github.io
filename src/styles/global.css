@@ -1,0 +1,86 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--main-bg);
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  appearance: none;
+  border-radius: 0;
+  outline: none;
+  font: inherit;
+}
+
+/* ── 테마: GitHub Dark (기본) ── */
+:root {
+  --main-bg: #24292e;
+  --text-color: #efefef;
+  --muted-text: #a3a3a3;
+  --accent-color: #f9826c;
+  --titlebar-bg: #1f2428;
+  --titlebar-border: #191d20;
+  --sidebar-bg: #24292e;
+  --sidebar-hover-bg: #1f2428;
+  --sidebar-icon: #6a737d;
+  --sidebar-icon-active: #e1e4e8;
+  --explorer-bg: #1f2428;
+  --explorer-hover-bg: #24292e;
+  --explorer-border: #161a1d;
+  --tabs-bg: #1f2428;
+  --tab-bg: #1f2428;
+  --tab-active-bg: #24292e;
+  --tab-border: #24292e;
+  --bottombar-bg: #24292e;
+  --bottombar-border: #1b1f23;
+  --bottombar-hover-bg: #4f4f52;
+  --scrollbar-track-bg: #24292e;
+  --scrollbar-thumb-bg: #333536;
+  --article-bg: #1f2428;
+}
+
+/* ── 테마: Dracula ── */
+[data-theme='dracula'] {
+  --main-bg: #282a36;
+  --text-color: #efefef;
+  --muted-text: #a3a3a3;
+  --accent-color: #bd93f9;
+  --titlebar-bg: #1e1f29;
+  --titlebar-border: #191a21;
+  --sidebar-bg: #343746;
+  --sidebar-hover-bg: #3c3d51;
+  --sidebar-icon: #6a737d;
+  --sidebar-icon-active: #e1e4e8;
+  --explorer-bg: #21222c;
+  --explorer-hover-bg: #313241;
+  --explorer-border: #161a1d;
+  --tabs-bg: #191a21;
+  --tab-bg: #21222c;
+  --tab-active-bg: #282a36;
+  --tab-border: #191a21;
+  --bottombar-bg: #191a21;
+  --bottombar-border: #191a21;
+  --bottombar-hover-bg: #4f4f52;
+  --scrollbar-track-bg: #282a36;
+  --scrollbar-thumb-bg: #454647;
+  --article-bg: #21222c;
+}

@@ -1,0 +1,65 @@
+.title {
+  margin-bottom: 1em;
+}
+
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+}
+
+.item {
+  width: 260px;
+  max-width: 100%;
+  padding: 1em;
+  background-color: var(--article-bg);
+  border: 2px solid transparent;
+  border-radius: 0.5em;
+  cursor: pointer;
+}
+
+.selected {
+  border-color: var(--accent-color);
+}
+
+.preview {
+  display: flex;
+  height: 120px;
+  margin-bottom: 1em;
+  overflow: hidden;
+  border-radius: 0.3em;
+}
+
+.preview span:first-child {
+  width: 30%;
+}
+
+.preview span:last-child {
+  position: relative;
+  flex: 1;
+}
+
+.preview i {
+  position: absolute;
+  top: 0;
+  left: 12px;
+  width: 60px;
+  height: 3px;
+}
+
+.item h5 {
+  margin: 0.3em 0 0.8em;
+  color: var(--muted-text);
+  font-weight: 400;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.radio input {
+  appearance: auto;
+  accent-color: var(--accent-color);
+}

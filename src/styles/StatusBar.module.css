@@ -1,0 +1,51 @@
+.statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  height: 25px;
+  padding: 0 8px;
+  background-color: var(--bottombar-bg);
+  border-top: 1px solid var(--bottombar-border);
+  color: #fff;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.85rem;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 4px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.group .item:last-child {
+  margin-right: 0;
+}
+
+.item:hover {
+  background-color: var(--bottombar-hover-bg);
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  margin-right: 4px;
+}
+
+.gap {
+  margin-left: 6px;
+}
+
+@media (max-width: 600px) {
+  .hideMobile {
+    display: none;
+  }
+}

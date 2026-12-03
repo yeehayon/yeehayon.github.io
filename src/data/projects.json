@@ -1,0 +1,54 @@
+[
+  {
+    "type": "company",
+    "name": "샘플 프로젝트 01",
+    "image": "images/projects/sample-1.svg",
+    "description": "회사에서 진행한 프로젝트 설명이 들어갈 자리입니다.",
+    "tags": ["react", "next", "typescript", "react-query"],
+    "docs": "https://example.com"
+  },
+  {
+    "type": "company",
+    "name": "샘플 프로젝트 02",
+    "image": "images/projects/sample-2.svg",
+    "description": "프로젝트 한두 줄 소개가 들어갈 자리입니다.",
+    "tags": ["react", "zustand", "storybook"],
+    "docs": "https://example.com"
+  },
+  {
+    "type": "company",
+    "name": "샘플 프로젝트 03",
+    "image": "images/projects/sample-3.svg",
+    "description": "프로젝트 한두 줄 소개가 들어갈 자리입니다.",
+    "tags": ["html", "scss", "gsap"],
+    "retro": "https://example.com",
+    "docs": "https://example.com"
+  },
+  {
+    "type": "personal",
+    "name": "VS Code Portfolio",
+    "image": "images/projects/sample-4.svg",
+    "description": "VS Code 편집기 스타일의 포트폴리오 사이트입니다.",
+    "tags": ["react", "vite", "css-modules"],
+    "github": "https://github.com/yeehayon",
+    "demo": "https://example.com"
+  },
+  {
+    "type": "personal",
+    "name": "샘플 개인 프로젝트 05",
+    "image": "images/projects/sample-5.svg",
+    "description": "개인 프로젝트 소개가 들어갈 자리입니다.",
+    "tags": ["javascript", "api"],
+    "retro": "https://example.com",
+    "github": "https://github.com/yeehayon",
+    "demo": "https://example.com"
+  },
+  {
+    "type": "personal",
+    "name": "샘플 개인 프로젝트 06",
+    "image": "images/projects/sample-6.svg",
+    "description": "개인 프로젝트 소개가 들어갈 자리입니다.",
+    "tags": ["typescript", "node"],
+    "github": "https://github.com/yeehayon"
+  }
+]

@@ -1,0 +1,42 @@
+.tabsbar {
+  display: flex;
+  flex-shrink: 0;
+  width: 100%;
+  overflow-x: auto;
+  background: var(--tabs-bg);
+}
+
+.tabsbar::-webkit-scrollbar {
+  height: 4px;
+}
+.tabsbar::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb-bg);
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 8px 16px;
+  background: var(--tab-bg);
+  border: 1px solid var(--tab-border);
+  border-top: 1px solid transparent;
+  color: #ececec;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.active {
+  background: var(--tab-active-bg);
+  border-bottom-color: var(--tab-active-bg);
+  border-top-color: var(--accent-color);
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+}

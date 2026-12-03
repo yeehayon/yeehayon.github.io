@@ -1,0 +1,75 @@
+.explorer {
+  width: 172px;
+  flex-shrink: 0;
+  background-color: var(--explorer-bg);
+  border-right: 1px solid var(--explorer-border);
+  color: #e1e4e8;
+  font-family: 'Source Sans 3', sans-serif;
+}
+
+.title {
+  padding: 8px;
+  margin-bottom: 16px;
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 10px;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  font-size: 1rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.chevron {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s;
+}
+
+.chevronOpen {
+  transform: rotate(90deg);
+}
+
+.list {
+  list-style: none;
+}
+
+.file {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 2px 8px;
+  margin-bottom: 4px;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 300;
+  text-align: left;
+  cursor: pointer;
+}
+
+.file:hover,
+.active {
+  background-color: var(--explorer-hover-bg);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .explorer {
+    display: none;
+  }
+}
