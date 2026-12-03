@@ -5,6 +5,9 @@
 // 비워두거나 불러오기에 실패하면 아래 posts 목록을 보여줍니다.
 export const blog = {
   rssUrl: 'https://leehayon.tistory.com/rss',
+  // 이 카테고리(하위 카테고리 포함)에 속한 글만 보여줍니다. 비우면 전체 글을 보여줍니다.
+  category: 'dev',
+  emptyText: '아직 작성된 개발 글이 없어요. 곧 채워질 예정입니다! 🛠️',
   maxPosts: 6,
   posts: [
     {

@@ -9,12 +9,18 @@ function findImage(html = '') {
   return match ? match[1] : ''
 }
 
-async function fetchRss(url, max) {
+// 'dev' 또는 'dev/react' 처럼 지정한 카테고리와 그 하위 카테고리만 통과
+function inCategory(item, category) {
+  if (!category) return true
+  return (item.categories || []).some((c) => c === category || c.startsWith(`${category}/`))
+}
+
+async function fetchRss(url, max, category) {
   const api = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(url)}`
   const res = await fetch(api)
   const data = await res.json()
   if (data.status !== 'ok') throw new Error(data.message || 'RSS를 불러오지 못했습니다')
-  return data.items.slice(0, max).map((item) => ({
+  return data.items.filter((item) => inCategory(item, category)).slice(0, max).map((item) => ({
     title: item.title,
     link: item.link,
     pubDate: item.pubDate,
@@ -28,7 +34,7 @@ export default function Blog() {
   useEffect(() => {
     if (!blog.rssUrl) return
     let cancelled = false
-    fetchRss(blog.rssUrl, blog.maxPosts)
+    fetchRss(blog.rssUrl, blog.maxPosts, blog.category)
       .then((items) => !cancelled && setPosts(items))
       .catch(() => !cancelled && setPosts(blog.posts))
     return () => {
@@ -41,6 +47,8 @@ export default function Blog() {
       <h2 className={styles.title}>Recent Posts from blog ✍️</h2>
       {posts === null ? (
         <p>Loading...</p>
+      ) : posts.length === 0 ? (
+        <p className={styles.empty}>{blog.emptyText}</p>
       ) : (
         <div className={styles.grid}>
           {posts.map((post) => (
