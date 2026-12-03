@@ -1,15 +1,16 @@
+// 테마 목록. colors 는 Setting 페이지의 원형 미리보기 그림에 쓰입니다.
 export const THEMES = [
   {
     id: 'githubDark',
     name: 'GitHub Dark',
     publisher: 'GitHub',
-    preview: ['#1f2428', '#24292e', '#f9826c'],
+    colors: { bg: '#24292e', side: '#1f2428', accent: '#f9826c', a: '#9de6a4', b: '#ae93ea', c: '#a3c6f4' },
   },
   {
     id: 'dracula',
     name: 'Dracula',
     publisher: 'Dracula Theme',
-    preview: ['#21222c', '#282a36', '#bd93f9'],
+    colors: { bg: '#282a36', side: '#21222c', accent: '#bd93f9', a: '#cd72ab', b: '#85f789', c: '#f2f999' },
   },
 ]
 

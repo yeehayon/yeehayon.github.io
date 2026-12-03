@@ -1,0 +1,13 @@
+.title {
+  margin-bottom: 0.8em;
+}
+
+.selector {
+  margin-right: 0.5em;
+  color: var(--accent-color);
+}
+
+.property {
+  display: inline-block;
+  margin: 0 0.3em 0 2em;
+}

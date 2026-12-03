@@ -56,6 +56,11 @@ textarea {
   --scrollbar-track-bg: #24292e;
   --scrollbar-thumb-bg: #333536;
   --article-bg: #1f2428;
+  --button-bg: #176f2c;
+  --button-text: #dcffe4;
+  --tagname-text-color: #9de6a4;
+  --attributename-text-color: #ae93ea;
+  --attributevalue-text-color: #a3c6f4;
 }
 
 /* ── 테마: Dracula ── */
@@ -83,4 +88,9 @@ textarea {
   --scrollbar-track-bg: #282a36;
   --scrollbar-thumb-bg: #454647;
   --article-bg: #21222c;
+  --button-bg: #44475a;
+  --button-text: #f8f8f2;
+  --tagname-text-color: #cd72ab;
+  --attributename-text-color: #85f789;
+  --attributevalue-text-color: #f2f999;
 }

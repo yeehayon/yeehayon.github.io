@@ -1,0 +1,76 @@
+.block {
+  counter-reset: line;
+  font-size: 1.2rem;
+  line-height: 2rem;
+}
+
+.block a {
+  color: var(--accent-color);
+}
+
+.block a:hover {
+  text-decoration: underline;
+}
+
+.line {
+  display: flex;
+  align-items: flex-start;
+  min-height: 2rem;
+}
+
+.line::before {
+  counter-increment: line;
+  content: counter(line);
+  flex-shrink: 0;
+  min-width: 26px;
+  margin-right: 1rem;
+  color: grey;
+  text-align: right;
+}
+
+.tag {
+  color: var(--text-color);
+}
+
+.tagName {
+  color: var(--tagname-text-color);
+}
+
+.attr {
+  color: var(--attributename-text-color);
+}
+
+.attrValue {
+  color: var(--attributevalue-text-color);
+}
+
+.content {
+  min-width: 0;
+}
+
+.content dl {
+  margin: 0;
+}
+
+.content dt em {
+  color: var(--accent-color);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.content dd {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .block {
+    font-size: 0.85rem;
+    line-height: 1.5rem;
+  }
+  .line {
+    min-height: 1.5rem;
+  }
+  .line::before {
+    min-width: 16px;
+  }
+}

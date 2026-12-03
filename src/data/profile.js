@@ -2,6 +2,6 @@
 export const profile = {
   name: 'Hayon Lee',
   greeting: "Hello 'Hayon' World!",
-  role: "I'm Frontend Developer",
+  role: 'React · Vue · Web Publishing을 즐기는 Frontend Developer',
   github: 'https://github.com/yeehayon',
 }

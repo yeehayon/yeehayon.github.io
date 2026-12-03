@@ -1,65 +1,68 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
 .title {
-  margin-bottom: 1em;
+  margin-bottom: 0.8em;
 }
 
 .items {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(auto-fit, minmax(10em, 1fr));
+  align-items: center;
   gap: 1.5em;
+  margin: 0 2em;
 }
 
 .item {
-  width: 260px;
-  max-width: 100%;
-  padding: 1em;
-  background-color: var(--article-bg);
+  text-align: center;
+}
+
+.badge {
+  display: block;
+  width: 40%;
+  max-width: 220px;
+  margin: 0 auto;
+}
+
+.item h3,
+.item h5 {
+  margin: 0.4em;
+}
+
+/* 라디오 버튼은 숨기고 라벨을 버튼처럼 보이게 */
+.radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1em;
+  padding: 0.2em 0.5em;
+  background-color: var(--button-bg);
   border: 2px solid transparent;
-  border-radius: 0.5em;
+  color: var(--button-text);
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
   cursor: pointer;
 }
 
-.selected {
+.radio:checked + .button {
   border-color: var(--accent-color);
 }
 
-.preview {
-  display: flex;
-  height: 120px;
-  margin-bottom: 1em;
-  overflow: hidden;
-  border-radius: 0.3em;
+.radio:focus-visible + .button {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
 }
 
-.preview span:first-child {
-  width: 30%;
-}
-
-.preview span:last-child {
-  position: relative;
-  flex: 1;
-}
-
-.preview i {
-  position: absolute;
-  top: 0;
-  left: 12px;
-  width: 60px;
-  height: 3px;
-}
-
-.item h5 {
-  margin: 0.3em 0 0.8em;
-  color: var(--muted-text);
-  font-weight: 400;
-}
-
-.radio {
-  display: flex;
-  align-items: center;
-  gap: 0.5em;
-}
-
-.radio input {
-  appearance: auto;
-  accent-color: var(--accent-color);
+@media (max-width: 600px) {
+  .items {
+    margin: 0;
+  }
 }
